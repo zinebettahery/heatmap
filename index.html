@@ -924,7 +924,7 @@ function render3D() {
 /* ---------- WebGL warehouse: real racks, corridors, zones (three.js) ---------- */
 const UNIT = { BL: 2.7, RD: 1.1, LH: 1.7, PITCH: 4.6 };          // bay length, rack depth, level height, aisle pitch (metres)
 const ZONE_COL = { "Area 1": 0xcfdcf2, "Area 2": 0xd3ebd8, "Area 3": 0xf6e4c6, "Low seller packaging Area": 0xe5d7f1 };
-const GAP_LABELS = { 418: "Packaging Area", 433: "Customer orders aisles" };
+const GAP_LABELS = { 418: "Packaging Area", 433: "Customer orders aisles", 434: "orders" };
 const WH = { inited: false, bounds: { w: 100, d: 100, cx: 0, cz: 0, fx: 0 }, bins: new Map(), codes: [],
              cam: { mode: "orbit", yaw: .55, pitch: .6, dist: 200, wyaw: 0, wpitch: 0 } };
 
